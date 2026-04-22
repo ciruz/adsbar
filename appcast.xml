@@ -4,7 +4,7 @@
     <title>ADSBar</title>
     <item>
       <title>Version 1.2</title>
-      <sparkle:version>1.2</sparkle:version>
+      <sparkle:version>1</sparkle:version>
       <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <enclosure
