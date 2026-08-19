@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="assets/adsbaricon.png" width="96">
 </p>
@@ -44,6 +46,8 @@ Planefinder stations also fetch aircraft data from `/ajax/aircraft` for aircraft
 Airplanes.Live connects to the external API at `api.airplanes.live` and shows feed status, MLAT peers, bandwidth, RTT, and nearby aircraft count. No API key required.
 
 ## Install
+
+Requires macOS 14.0+.
 
 **Homebrew:**
 
